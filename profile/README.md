@@ -1,9 +1,9 @@
 [![AURA, your personal AI assistant, beside a glowing spiral galaxy](https://autonomousura.github.io/media/aura-profile.jpg)](https://autonomousura.github.io/)
 
 <p align="center">
-  <a href="https://autonomousura.github.io/#tour"><strong>Take the tour</strong></a> &nbsp; · &nbsp;
-  <a href="https://autonomousura.github.io/#cores">Explore the cores</a> &nbsp; · &nbsp;
-  <a href="https://www.youtube.com/watch?v=8Au24ALXYPw">Watch the reveal</a>
+  <a href="https://autonomousura.github.io/#tour"><strong>Tour</strong></a> &nbsp; · &nbsp;
+  <a href="https://autonomousura.github.io/#cores">18 cores</a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/watch?v=8Au24ALXYPw">Reveal trailer</a>
 </p>
 
 AURA is a personal AI assistant for your computer, Android phone, home and car. Talk to it or type a request. AURA can use the apps and devices you connect and show the result where you need it.
@@ -27,6 +27,6 @@ Choose a local model on supported hardware or connect a cloud model. Decide whic
 
 The **core** is the animated form you see when AURA listens, thinks and speaks. Try all 18 designs in the [interactive gallery](https://autonomousura.github.io/#cores).
 
-[See all ten demos](https://autonomousura.github.io/#in-action) · [How permissions and models work](https://autonomousura.github.io/#about)
+[All demos](https://autonomousura.github.io/#in-action) · [Permissions and models](https://autonomousura.github.io/#about)
 
 *The demos use simulated devices and sample data. Available features depend on your hardware, model and connections.*
