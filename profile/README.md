@@ -27,6 +27,6 @@ Choose a local model on supported hardware or connect a cloud model. Decide whic
 
 The **core** is the animated form you see when AURA listens, thinks and speaks. Try all 18 designs in the [interactive gallery](https://autonomousura.github.io/#cores).
 
-[All demos](https://autonomousura.github.io/#in-action) · [Permissions and models](https://autonomousura.github.io/#about)
+[All demos](https://autonomousura.github.io/#in-action) · [Privacy & models](https://autonomousura.github.io/#about)
 
 *The demos use simulated devices and sample data. Available features depend on your hardware, model and connections.*
